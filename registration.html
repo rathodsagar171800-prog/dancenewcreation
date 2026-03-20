@@ -7,7 +7,6 @@
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -64,7 +63,9 @@
                         "primary-container": "#fac90e",
                         "secondary-fixed": "#c3f400",
                         "on-secondary": "#455900",
-                        "on-secondary-container": "#efffbc"
+                        "on-secondary-container": "#efffbc",
+                        "brand-blue": "#0056b3",
+                        "royal-accent": "#003d7e"
                     },
                     fontFamily: {
                         "headline": ["Epilogue"],
@@ -122,62 +123,88 @@
 </div>
 <div class="relative z-20 max-w-4xl">
 <h1 class="font-headline font-black text-6xl md:text-9xl uppercase tracking-tighter leading-[0.9] text-primary mb-6">
-                    Step into <br/> your <span class="text-white italic">Power</span>
+                Step into <br/> your <span class="text-white italic">Power</span>
 </h1>
 <p class="font-body text-xl md:text-2xl text-on-surface-variant max-w-2xl mb-10 leading-relaxed">
-                    Experience elite performance training led by <span class="text-secondary font-bold">Vikas Pawar</span>. Where the precision of professional dance meets the raw intensity of high-performance fitness.
-                </p>
+                Experience elite performance training led by <span class="text-secondary font-bold">Vikas Pawar</span>. Where the precision of professional dance meets the raw intensity of high-performance fitness.
+            </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="kinetic-gradient text-on-primary font-headline font-extrabold text-lg px-10 py-5 rounded-md flex items-center justify-center gap-3 transition-transform hover:scale-105 active:scale-95 shadow-xl shadow-primary/10" href="#register">
-                        COMPLETE REGISTRATION
-                        <span class="material-symbols-outlined">arrow_forward</span>
+                    COMPLETE REGISTRATION
+                    <span class="material-symbols-outlined">arrow_forward</span>
 </a>
 </div>
 </div>
 </section>
-<!-- Why Join Section: Bento Grid -->
+<!-- Why Join Section: 2x2 Video Grid -->
 <section class="py-24 px-8 bg-surface-container-low">
 <div class="max-w-7xl mx-auto">
 <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
 <div>
-<span class="text-secondary font-headline font-bold tracking-widest uppercase text-sm">Elevate Your Standard</span>
+<span class="text-brand-blue font-headline font-bold tracking-widest uppercase text-sm">Elevate Your Standard</span>
 <h2 class="font-headline font-black text-5xl md:text-7xl uppercase tracking-tighter text-white mt-2">Why New Creation?</h2>
 </div>
 <p class="max-w-sm text-on-surface-variant font-body mb-2">We don't just train bodies; we cultivate elite performers through a synergy of motion and discipline.</p>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
-<!-- Card 1 -->
-<div class="md:col-span-8 bg-surface-container-high p-10 rounded-xl relative overflow-hidden group">
-<div class="relative z-10">
-<span class="material-symbols-outlined text-secondary text-5xl mb-6" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
-<h3 class="font-headline font-extrabold text-3xl uppercase text-white mb-4">Elite Mentorship</h3>
-<p class="text-on-surface-variant text-lg max-w-md">Learn directly from Vikas Pawar and a team of world-class choreographers and fitness experts dedicated to your evolution.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Video Item 1 -->
+<div class="relative group aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
+<video autoplay="" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500" loop="" muted="" playsinline="">
+<source src="da9.mp4" type="video/mp4"/>
+</video>
+<div class="absolute inset-0 bg-gradient-to-t from-brand-blue/60 to-transparent opacity-40 group-hover:opacity-20 transition-opacity duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-20 h-20 rounded-full border-2 border-white/50 flex items-center justify-center group-hover:scale-110 transition-transform duration-500 bg-white/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
 </div>
-<div class="absolute right-0 bottom-0 w-1/2 h-full opacity-20 group-hover:opacity-40 transition-opacity">
-<img class="w-full h-full object-cover" data-alt="Close up of professional athlete training under dim lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFmqOXTv0KGerhVxDwgheTL-KZ4vEshBeNtyj1xzVubdlGrv9Kh92EpztUzdn6-tmvzvkNXFsLKxTRScYBC4Ud2jmFCTEWIKo0QhFfeDVEhUDlYTBNK3KqUwB73yptIGF8nI-gbh4yLqIMGYe5FOoHirI87nvxmczIga0c9-F56okIYIjqmrDaQPfT9UVxYVkuvk6DJiHSXPu_rnp5vfHxIdUGc9Aeib6i2c_18eDidsuOsmwF5lUvmhE4TtHbQbsDc20upen7tuiX"/>
+</div>
+<div class="absolute bottom-0 left-0 p-6 z-10">
+<h3 class="font-headline font-black text-xl text-white uppercase italic tracking-tighter">Elite Performance</h3>
 </div>
 </div>
-<!-- Card 2 -->
-<div class="md:col-span-4 bg-primary p-10 rounded-xl flex flex-col justify-between">
-<div>
-<span class="material-symbols-outlined text-on-primary text-5xl mb-6">bolt</span>
-<h3 class="font-headline font-extrabold text-3xl uppercase text-on-primary mb-4">Holistic Fitness</h3>
+<!-- Video Item 2 -->
+<div class="relative group aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
+<video autoplay="" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500" loop="" muted="" playsinline="">
+<source src="d13.mp4"fitness_video.mp4" type="video/mp4"/>
+</video>
+<div class="absolute inset-0 bg-gradient-to-t from-brand-blue/60 to-transparent opacity-40 group-hover:opacity-20 transition-opacity duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-20 h-20 rounded-full border-2 border-white/50 flex items-center justify-center group-hover:scale-110 transition-transform duration-500 bg-white/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
 </div>
-<p class="text-on-primary-container font-medium">A unique blend of agility, strength, and mental fortitude designed for the modern mover.</p>
 </div>
-<!-- Card 3 -->
-<div class="md:col-span-5 bg-surface-container-highest p-10 rounded-xl border border-outline-variant/10">
-<span class="material-symbols-outlined text-secondary text-5xl mb-6">camera_video</span>
-<h3 class="font-headline font-extrabold text-3xl uppercase text-white mb-4">Cutting-edge Studio</h3>
-<p class="text-on-surface-variant">State-of-the-art facilities equipped with professional dance floors and elite training equipment.</p>
+<div class="absolute bottom-0 left-0 p-6 z-10">
+<h3 class="font-headline font-black text-xl text-white uppercase italic tracking-tighter">High Intensity</h3>
 </div>
-<!-- Card 4 -->
-<div class="md:col-span-7 bg-surface-variant p-1 p-10 rounded-xl flex items-center justify-center relative overflow-hidden">
-<div class="absolute inset-0 bg-neutral-900/60 z-10"></div>
-<img class="absolute inset-0 w-full h-full object-cover" data-alt="High energy dance class in a modern studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-ooqFYR66VH_v_Yy7jkg4e-7OhbdxDcM5q6oyLb8KdokuFheOdYSw-mYHKT3SLS3fHlfWHOnNda6kPc0gFREQFdF88OQI2nSBC9aRva0UjUSN_DGO6NWth0RHjRMZphu0gOGlfbZkv4DDMd1WqfUGw1wo_UlmSKAEpwj5z4mrWz_M0mHxkkKqsed3c8gyZFZydYriZa7GdKC_8pr5yRf2JWWWIeQiLvHDuZVGKPq9Wx_7aPIgNrePgZqON5-If2fK4OG-4ZtRi_Ci"/>
-<div class="relative z-20 text-center">
-<h4 class="font-headline font-black text-4xl uppercase text-white">Join the Community</h4>
-<p class="text-secondary font-bold mt-2">100+ Active Members</p>
+</div>
+<!-- Video Item 3 -->
+<div class="relative group aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
+<video autoplay="" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500" loop="" muted="" playsinline="">
+<source src="d12.mp4"studio_video.mp4" type="video/mp4"/>
+</video>
+<div class="absolute inset-0 bg-gradient-to-t from-brand-blue/60 to-transparent opacity-40 group-hover:opacity-20 transition-opacity duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-20 h-20 rounded-full border-2 border-white/50 flex items-center justify-center group-hover:scale-110 transition-transform duration-500 bg-white/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 p-6 z-10">
+<h3 class="font-headline font-black text-xl text-white uppercase italic tracking-tighter">Professional Studio</h3>
+</div>
+</div>
+<!-- Video Item 4 -->
+<div class="relative group aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
+<video autoplay="" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500" loop="" muted="" playsinline="">
+<source src="da10.mp4" type="video/mp4"/>
+</video>
+<div class="absolute inset-0 bg-gradient-to-t from-brand-blue/60 to-transparent opacity-40 group-hover:opacity-20 transition-opacity duration-500"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-20 h-20 rounded-full border-2 border-white/50 flex items-center justify-center group-hover:scale-110 transition-transform duration-500 bg-white/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 p-6 z-10">
+<h3 class="font-headline font-black text-xl text-white uppercase italic tracking-tighter">Dynamic Synergy</h3>
 </div>
 </div>
 </div>
@@ -225,12 +252,11 @@
 <h2 class="font-headline font-black text-5xl md:text-8xl uppercase tracking-tighter text-white mb-8">Ready to <span class="text-secondary italic">Exceed</span>?</h2>
 <p class="font-body text-xl text-on-surface-variant mb-12 max-w-2xl mx-auto">Click the button below to be redirected to our official registration form. Secure your elite mentorship today.</p>
 <a class="inline-flex items-center gap-4 bg-secondary text-on-secondary font-headline font-black text-2xl px-12 py-8 rounded-lg hover:bg-secondary-fixed-dim transition-all group shadow-2xl shadow-secondary/20 active:scale-95" href="https://forms.gle/GWKeiTt3zRytQ9gLA" target="_blank">
-                    COMPLETE REGISTRATION FORM
-                    <span class="material-symbols-outlined text-4xl group-hover:translate-x-2 transition-transform">open_in_new</span>
+                COMPLETE REGISTRATION FORM
+                <span class="material-symbols-outlined text-4xl group-hover:translate-x-2 transition-transform">open_in_new</span>
 </a>
 <div class="mt-12 flex items-center justify-center gap-8 opacity-50 grayscale">
 <img alt="Google Forms" class="h-6" data-alt="Google Forms Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9MrnGCbPTSEelb29rhtpYMc3_ZKkj30DaVWzvi0UAZZiVjKGbz3nu3Yo_PaGfx12lSOJDUhHkF1nJBDmXyauFmiZXkPmxdm6WvgJINIZXY3VDA9z3zOlgULblGrP_sVUvRrYt3Xts4IOjRzBqsKTuEzjsEyoWa5EU-eLi-EqsFP-W46UVG9xJgR9j19qklYGbAIv3sqJY5dDjKS_ET8mUiiVtM4DnmQbqI7vbJStwaQkBhNbZnK-cXGp7ViWJjYA4c2Jri7Kcn43s"/>
-<span class="text-sm font-label uppercase tracking-widest text-on-surface-variant"></span> </span>
 </div>
 </div>
 </section>
